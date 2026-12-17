@@ -20,10 +20,13 @@ Liste a versão do Python e os recursos que pretende utilizar:
 Marque o que fará parte da entrega mínima (MVP) e o que será bônus:
 
 **Essenciais (MVP):**
-- [ ] Funcionalidade 1 (ex: Cadastrar bolsas de cada tipo sanguineo)
-- [ ] Funcionalidade 2 (ex: Listar e filtrar estoques)
-- [ ] Funcionalidade 3 (ex: Salvar dados em arquivo)
+- [ ] Funcionalidade 1 (Cadastrar bolsas de cada tipo sanguineo)
+- [ ] Funcionalidade 2 (Listar e filtrar estoques)
+- [ ] Funcionalidade 3 (Salvar dados em arquivo-Emitir Relatorios)
 - [ ] Funcionalidade 4 (Registrar entradas e saidas)
+- [ ] Funcionalidade 5 (Cadrastro de Doadores)
+- [ ] Funcionalidade 6 (Emitir Alertas)
+- [ ] Funcionalidade 7 (Controle de Validade das bolsas)
 
 **Extras (Desejável):**
 - [ ] Funcionalidade bônus (ex: Exportar relatório formatado)
